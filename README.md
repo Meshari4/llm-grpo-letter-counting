@@ -40,11 +40,11 @@ Rather than a single sparse reward (right/wrong), five reward functions provide 
 ┌─────────────────────────────────────────────────────────────────┐
 │                      REWARD FUNCTIONS                           │
 ├──────────────────────┬──────────────────────────────────────────┤
-│  numbering_reward    │  Correct sequential numbering (1,2,3..) │
-│  spelling_reward     │  Accurate letter-by-letter spelling     │
+│  numbering_reward    │  Correct sequential numbering (1,2,3..)  │
+│  spelling_reward     │  Accurate letter-by-letter spelling      │
 │  counting_reward     │  Correct running count of target letter  │
-│  format_reward       │  Proper <reasoning>/<answer> XML tags   │
-│  correctness_reward  │  Final answer matches ground truth      │
+│  format_reward       │  Proper <reasoning>/<answer> XML tags    │
+│  correctness_reward  │  Final answer matches ground truth       │
 └──────────────────────┴──────────────────────────────────────────┘
 ```
 
@@ -121,17 +121,6 @@ The letter "g" appears 2 times in the word "engage".
 | Positive examples | Every unique letter in each word |
 | Negative examples | Random letters not in the word (count = 0) |
 | Total records | ~350+ (word, letter, count) triples |
-
----
-
-## Project Structure
-
-```
-├── Teaching_LLM_to_Reason_GRPO.ipynb   # Full pipeline: prompting → dataset → rewards → GRPO → eval
-├── grpo_saved_lora/                     # Trained LoRA adapter weights
-├── training_curves.png                  # Reward progression plots
-└── README.md
-```
 
 ---
 
